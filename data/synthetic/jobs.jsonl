@@ -1,0 +1,60 @@
+{"created_at": "2026-05-07T01:23:57+00:00", "job_id": "J0001", "preferred_skills": ["React", "Docker"], "required_skills": ["Node.js", "FastAPI"], "title": "Data Engineer"}
+{"created_at": "2026-02-13T08:21:38+00:00", "job_id": "J0002", "preferred_skills": ["Docker", "Django"], "required_skills": ["Node.js", "FastAPI", "Excel"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-02-04T12:10:50+00:00", "job_id": "J0003", "preferred_skills": ["AWS", "React"], "required_skills": ["Node.js", "NodeJS", "JavaScript", "FastAPI"], "title": "Python Developer"}
+{"created_at": "2026-04-27T23:20:04+00:00", "job_id": "J0004", "preferred_skills": ["Git", "SQL"], "required_skills": ["Python", "FastAPI", "Power BI", "NodeJS"], "title": "Python Developer"}
+{"created_at": "2026-03-06T07:21:24+00:00", "job_id": "J0005", "preferred_skills": ["SQL", "Excel"], "required_skills": ["React", "Tableau", "Power BI"], "title": "Python Developer"}
+{"created_at": "2026-06-09T13:13:17+00:00", "job_id": "J0006", "preferred_skills": ["JavaScript", "Docker"], "required_skills": ["Machine Learning", "Data Analysis", "Node.js", "Git"], "title": "Data Scientist"}
+{"created_at": "2026-03-10T01:21:38+00:00", "job_id": "J0007", "preferred_skills": ["Node.js", "AWS"], "required_skills": ["Tableau", "React", "Python", "JavaScript"], "title": "Data Scientist"}
+{"created_at": "2026-05-23T06:05:28+00:00", "job_id": "J0008", "preferred_skills": ["SQL", "Excel"], "required_skills": ["Data Analysis", "FastAPI", "Python"], "title": "Data Engineer"}
+{"created_at": "2026-04-17T00:39:22+00:00", "job_id": "J0009", "preferred_skills": ["Power BI", "Excel"], "required_skills": ["Node.js", "Docker", "NodeJS"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-02-01T14:02:03+00:00", "job_id": "J0010", "preferred_skills": ["AWS", "FastAPI"], "required_skills": ["Data Analysis", "Git", "React"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-03-03T21:19:42+00:00", "job_id": "J0011", "preferred_skills": ["Python", "Node.js"], "required_skills": ["Machine Learning", "Django", "Git"], "title": "Junior Data Analyst"}
+{"created_at": "2026-05-23T03:17:51+00:00", "job_id": "J0012", "preferred_skills": ["JavaScript", "Power BI"], "required_skills": ["Data Analysis", "SQL", "Node.js"], "title": "Python Developer"}
+{"created_at": "2026-05-17T19:13:46+00:00", "job_id": "J0013", "preferred_skills": ["FastAPI", "AWS"], "required_skills": ["Machine Learning", "Node.js"], "title": "Data Engineer"}
+{"created_at": "2026-01-31T12:09:24+00:00", "job_id": "J0014", "preferred_skills": ["Machine Learning", "Power BI"], "required_skills": ["Git", "Tableau"], "title": "Frontend Developer"}
+{"created_at": "2026-05-16T09:10:19+00:00", "job_id": "J0015", "preferred_skills": ["JavaScript", "AWS"], "required_skills": ["Data Analysis", "Node.js"], "title": "Frontend Developer"}
+{"created_at": "2026-03-18T07:03:25+00:00", "job_id": "J0016", "preferred_skills": ["Data Analysis", "SQL"], "required_skills": ["Excel", "Tableau", "JavaScript", "Git"], "title": "Junior Data Analyst"}
+{"created_at": "2026-02-27T04:41:59+00:00", "job_id": "J0017", "preferred_skills": ["SQL", "Power BI"], "required_skills": ["AWS", "Machine Learning", "Python", "Node.js"], "title": "Data Scientist"}
+{"created_at": "2026-01-16T21:50:59+00:00", "job_id": "J0018", "preferred_skills": ["NodeJS", "Node.js"], "required_skills": ["AWS", "Data Analysis", "SQL", "Python"], "title": "Backend Developer"}
+{"created_at": "2026-06-23T18:25:52+00:00", "job_id": "J0019", "preferred_skills": ["Excel", "Power BI"], "required_skills": ["Data Analysis", "JavaScript", "Django"], "title": "Data Engineer"}
+{"created_at": "2026-06-21T22:41:42+00:00", "job_id": "J0020", "preferred_skills": ["React", "Data Analysis"], "required_skills": ["Excel", "SQL", "Tableau", "AWS"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-04-01T07:19:37+00:00", "job_id": "J0021", "preferred_skills": ["Python", "Node.js"], "required_skills": ["FastAPI", "Machine Learning", "React"], "title": "Data Engineer"}
+{"created_at": "2026-05-27T01:40:11+00:00", "job_id": "J0022", "preferred_skills": ["FastAPI", "Python"], "required_skills": ["React", "Git", "JavaScript"], "title": "Python Developer"}
+{"created_at": "2026-02-14T04:17:10+00:00", "job_id": "J0023", "preferred_skills": ["Django", "Power BI"], "required_skills": ["Data Analysis", "SQL", "Tableau", "Node.js"], "title": "AI Engineer"}
+{"created_at": "2026-04-22T05:02:31+00:00", "job_id": "J0024", "preferred_skills": ["Power BI", "FastAPI"], "required_skills": ["SQL", "Git", "NodeJS", "Excel"], "title": "Data Engineer"}
+{"created_at": "2026-04-08T11:57:44+00:00", "job_id": "J0025", "preferred_skills": ["SQL", "React"], "required_skills": ["AWS", "JavaScript"], "title": "Junior Data Analyst"}
+{"created_at": "2026-06-06T23:42:00+00:00", "job_id": "J0026", "preferred_skills": ["Data Analysis", "AWS"], "required_skills": ["JavaScript", "SQL", "Django", "React"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-02-09T05:00:43+00:00", "job_id": "J0027", "preferred_skills": ["Excel", "Machine Learning"], "required_skills": ["JavaScript", "Python"], "title": "Frontend Developer"}
+{"created_at": "2026-03-17T08:40:23+00:00", "job_id": "J0028", "preferred_skills": ["NodeJS", "SQL"], "required_skills": ["JavaScript", "Git", "Power BI", "AWS"], "title": "Data Scientist"}
+{"created_at": "2026-06-02T17:35:29+00:00", "job_id": "J0029", "preferred_skills": ["FastAPI", "Tableau"], "required_skills": ["Django", "Excel", "Node.js", "JavaScript"], "title": "Junior Data Analyst"}
+{"created_at": "2026-04-24T03:28:19+00:00", "job_id": "J0030", "preferred_skills": ["JavaScript", "Django"], "required_skills": ["Git", "SQL", "NodeJS", "Machine Learning"], "title": "AI Engineer"}
+{"created_at": "2026-06-18T10:43:39+00:00", "job_id": "J0031", "preferred_skills": ["Docker", "SQL"], "required_skills": ["Data Analysis", "Power BI"], "title": "Backend Developer"}
+{"created_at": "2026-04-22T01:49:17+00:00", "job_id": "J0032", "preferred_skills": ["Excel", "Git"], "required_skills": ["FastAPI", "Docker", "NodeJS", "JavaScript"], "title": "Data Engineer"}
+{"created_at": "2026-04-29T04:32:20+00:00", "job_id": "J0033", "preferred_skills": ["Power BI", "Node.js"], "required_skills": ["AWS", "Python", "Machine Learning", "JavaScript"], "title": "AI Engineer"}
+{"created_at": "2026-05-25T19:26:45+00:00", "job_id": "J0034", "preferred_skills": ["AWS", "JavaScript"], "required_skills": ["Django", "Python", "NodeJS", "Node.js"], "title": "Junior Data Analyst"}
+{"created_at": "2026-03-02T09:07:43+00:00", "job_id": "J0035", "preferred_skills": ["Python", "NodeJS"], "required_skills": ["Excel", "Docker", "Node.js"], "title": "Backend Developer"}
+{"created_at": "2026-01-27T02:16:54+00:00", "job_id": "J0036", "preferred_skills": ["Tableau", "SQL"], "required_skills": ["AWS", "Git", "FastAPI"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-04-28T11:24:25+00:00", "job_id": "J0037", "preferred_skills": ["Node.js", "JavaScript"], "required_skills": ["Docker", "Django", "Git"], "title": "Frontend Developer"}
+{"created_at": "2026-06-18T09:23:36+00:00", "job_id": "J0038", "preferred_skills": ["Power BI", "Tableau"], "required_skills": ["Machine Learning", "Data Analysis", "React", "Docker"], "title": "Software Engineer"}
+{"created_at": "2026-05-18T18:49:59+00:00", "job_id": "J0039", "preferred_skills": ["Data Analysis", "Machine Learning"], "required_skills": ["SQL", "Excel", "Django"], "title": "Backend Developer"}
+{"created_at": "2026-02-07T10:20:33+00:00", "job_id": "J0040", "preferred_skills": ["FastAPI", "Python"], "required_skills": ["Django", "Machine Learning", "AWS", "Excel"], "title": "Python Developer"}
+{"created_at": "2026-06-28T06:20:05+00:00", "job_id": "J0041", "preferred_skills": ["Python", "Power BI"], "required_skills": ["SQL", "Data Analysis"], "title": "Junior Data Analyst"}
+{"created_at": "2026-05-04T09:13:27+00:00", "job_id": "J0042", "preferred_skills": ["Tableau", "FastAPI"], "required_skills": ["NodeJS", "JavaScript", "Node.js"], "title": "Frontend Developer"}
+{"created_at": "2026-03-28T14:59:33+00:00", "job_id": "J0043", "preferred_skills": ["React", "Power BI"], "required_skills": ["Python", "Data Analysis"], "title": "AI Engineer"}
+{"created_at": "2026-02-01T18:01:43+00:00", "job_id": "J0044", "preferred_skills": ["Excel", "Node.js"], "required_skills": ["AWS", "Power BI"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-06-15T19:05:44+00:00", "job_id": "J0045", "preferred_skills": ["Power BI", "SQL"], "required_skills": ["Machine Learning", "JavaScript", "Python"], "title": "Python Developer"}
+{"created_at": "2026-02-22T06:01:13+00:00", "job_id": "J0046", "preferred_skills": ["JavaScript", "Docker"], "required_skills": ["NodeJS", "Git", "Data Analysis", "Tableau"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-06-26T23:58:11+00:00", "job_id": "J0047", "preferred_skills": ["Docker", "SQL"], "required_skills": ["Git", "Excel", "Python", "Django"], "title": "Data Engineer"}
+{"created_at": "2026-02-19T00:13:28+00:00", "job_id": "J0048", "preferred_skills": ["Docker", "Python"], "required_skills": ["Node.js", "Power BI"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-06-15T08:40:45+00:00", "job_id": "J0049", "preferred_skills": ["JavaScript", "NodeJS"], "required_skills": ["Power BI", "FastAPI", "Docker", "Tableau"], "title": "Frontend Developer"}
+{"created_at": "2026-06-10T01:34:00+00:00", "job_id": "J0050", "preferred_skills": ["Power BI", "NodeJS"], "required_skills": ["Docker", "JavaScript", "Data Analysis"], "title": "Software Engineer"}
+{"created_at": "2026-04-20T00:34:47+00:00", "job_id": "J0051", "preferred_skills": ["FastAPI", "Docker"], "required_skills": ["Django", "Power BI", "SQL", "Python"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-02-23T16:30:19+00:00", "job_id": "J0052", "preferred_skills": ["FastAPI", "Machine Learning"], "required_skills": ["Power BI", "JavaScript", "Tableau", "SQL"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-02-06T13:49:17+00:00", "job_id": "J0053", "preferred_skills": ["Django", "AWS"], "required_skills": ["Tableau", "Git", "JavaScript", "Docker"], "title": "Backend Developer"}
+{"created_at": "2026-03-20T11:14:06+00:00", "job_id": "J0054", "preferred_skills": ["Python", "Git"], "required_skills": ["React", "Docker"], "title": "AI Engineer"}
+{"created_at": "2026-02-27T09:37:02+00:00", "job_id": "J0055", "preferred_skills": ["Python", "Git"], "required_skills": ["Tableau", "AWS", "Machine Learning", "FastAPI"], "title": "Data Engineer"}
+{"created_at": "2026-05-18T11:50:25+00:00", "job_id": "J0056", "preferred_skills": ["Django", "Python"], "required_skills": ["Git", "NodeJS", "Docker"], "title": "AI Engineer"}
+{"created_at": "2026-05-04T22:45:24+00:00", "job_id": "J0057", "preferred_skills": ["Data Analysis", "Docker"], "required_skills": ["NodeJS", "Node.js", "FastAPI", "Git"], "title": "Software Engineer"}
+{"created_at": "2026-02-05T04:09:15+00:00", "job_id": "J0058", "preferred_skills": ["Machine Learning", "Git"], "required_skills": ["FastAPI", "Excel", "JavaScript"], "title": "Software Engineer"}
+{"created_at": "2026-05-29T03:27:23+00:00", "job_id": "J0059", "preferred_skills": ["Docker", "NodeJS"], "required_skills": ["Data Analysis", "React", "Machine Learning"], "title": "Software Engineer"}
+{"created_at": "2026-02-13T08:47:00+00:00", "job_id": "J0060", "preferred_skills": ["SQL", "Data Analysis"], "required_skills": ["Tableau", "AWS"], "title": "Business Intelligence Analyst"}
