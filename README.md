@@ -1,4 +1,3 @@
-# Resume Matcher AI
 
 A résumé-to-job matching project using synthetic candidate, job, and application data.
 
